@@ -1,0 +1,4 @@
+enum SendingPathType {
+  receiverFirst,
+  merchantFirst,
+}

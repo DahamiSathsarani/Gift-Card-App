@@ -1,0 +1,4 @@
+enum OTPVerifyPageType {
+  createAccount,
+  forgotPassword,
+}
